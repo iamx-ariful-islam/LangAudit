@@ -1,0 +1,119 @@
+{
+  "python": [
+    "eval(", "exec(", "subprocess.Popen(", "subprocess.call(", "subprocess.run(",
+    "os.system(", "os.popen(", "os.spawn(", "pty.spawn(", "input(",
+    "pickle.loads(", "pickle.load(", "marshal.loads(", "shelve.open(", "yaml.load(",
+    "yaml.unsafe_load(", "xml.etree.ElementTree.parse(", "minidom.parse(",
+    "xmlrpc.server(", "hashlib.md5(", "hashlib.sha1(", "tempfile.mktemp(",
+    "Flask(__name__)", "urlpatterns", "secret_key", "SECRET_KEY", "JWT_SECRET",
+    "requests.get(url, verify=False)", "urllib.request.urlopen(", "getattr(", "setattr(",
+    "compile(", "execfile(", "os.chmodfile(", "os.chown(", "hashlib.new('md5'",
+    "sys.setrecursionlimit(", "paramiko.exec_command(", "ftplib.FTP(", "telnetlib.Telnet("
+  ],
+  "react": [
+    "dangerouslySetInnerHTML", "dangerouslySetAttr", "eval(", "Function(", 
+    "setTimeout(", "setInterval(", "innerHTML", "outerHTML", "document.write(", 
+    "v-html", "prop-types", "localStorage.getItem(", "sessionStorage.getItem(",
+    "document.cookie", "window.location.href", "history.push(", "bypassSecurityTrustHtml(",
+    "bypassSecurityTrustScript(", "bypassSecurityTrustStyle(", "bypassSecurityTrustUrl(", 
+    "process.env.REACT_APP_", "process.env.", "apiKey", "api_key", "secret",
+    "dangerouslySetNonce", "createContext(", "createRef(", "useRef(", "window.name",
+    "window.status", "contentEditable", "allowSameOrigin", "postMessage("
+  ],
+  "php": [
+    "$_GET[", "$_POST[", "$_REQUEST[", "$_COOKIE[", "$_SERVER[",
+    "exec(", "passthru(", "system(", "shell_exec(", "popen(", 
+    "proc_open(", "pcntl_exec(", "eval(", "assert(", "preg_replace(", 
+    "create_function(", "include(", "include_once(", "require(", "require_once(",
+    "phpinfo(", "posix_mkfifo(", "posix_getlogin(", "posix_ttyname(", "getenv(", 
+    "get_current_user(", "proc_get_status(", "get_cfg_var(", "disk_free_space(", 
+    "disk_total_space(", "diskfreespace(", "getcwd(", "getlastmo(", "getmygid(",
+    "getmyinode(", "getmypid(", "getmyuid(", "unserialize(", "file_get_contents(",
+    "move_uploaded_file(", "xml_parse(", "simplexml_load_string(", "md5(", "sha1(",
+    "db2_execute(", "odbc_exec(", "pg_query(", "mysqli_query(", "base64_decode("
+  ],
+  "node": [
+    "eval(", "exec(", "execSync(", "spawn(", "spawnSync(", "fork(",
+    "vm.runInContext(", "vm.runInNewContext(", "vm.runInThisContext(", "vm.Script(",
+    "fs.readFile(", "fs.readFileSync(", "fs.writeFile(", "fs.writeFileSync(", 
+    "process.env.", "process.argv", "child_process", "crypto.createHash('md5')",
+    "crypto.createHash('sha1')", "http.createServer(", "https.createServer(",
+    "express()", "app.use(cors())", "helmet.disable(", "jsonwebtoken.sign(",
+    "jsonwebtoken.verify(", "serialize-javascript", "mongodb.connect(", "mongoose.connect(",
+    "sequelize.query(", "req.query", "req.body", "req.params", "req.headers",
+    "v8.deserialize(", "buffer.Buffer.allocUnsafe(", "http-proxy", "fastify"
+  ],
+  "bash": [
+    "eval ", "exec ", "sudo ", "curl ", "wget ", "chmod 777", "chown ",
+    "read ", "ssh ", "scp ", "ftp ", "telnet ", "/dev/tcp/", "/dev/udp/",
+    "nc ", "ncat ", "netcat ", "bash -i", "sh -i", "env ", "export ",
+    "alias ", "source ", ".hidden", "rm -rf /", "history -c", "iptables ",
+    "crontab ", "sed -i", "awk ", "dd if="
+  ],
+  "java": [
+    "Runtime.getRuntime().exec(", "ProcessBuilder(", "Method.invoke(", "Class.forName(",
+    "System.getProperty(", "System.getenv(", "System.loadLibrary(", "System.load(",
+    "Cipher.getInstance(\"DES\"", "Cipher.getInstance(\"AES/ECB", "MessageDigest.getInstance(\"MD5\"",
+    "MessageDigest.getInstance(\"SHA-1\"", "DriverManager.getConnection(", "Statement.execute(",
+    "XMLInputFactory.newInstance(", "DocumentBuilderFactory.newInstance(", "SAXParserFactory.newInstance(",
+    "ObjectInputStream.readObject(", "XMLDecoder.readObject(", "YAMLReader.read(",
+    "Cookie.setSecure(false)", "Cookie.setHttpOnly(false)", "BasicDataSource", "InitialContext.lookup("
+  ],
+  "go": [
+    "exec.Command(", "exec.CommandContext(", "syscall.Exec(", "os.StartProcess(",
+    "syscall.StartProcess(", "os.Getenv(", "os.LookupEnv(", "md5.New()", "sha1.New()",
+    "des.NewCipher(", "tls.Config{InsecureSkipVerify: true}", "sql.Open(", "QueryContext(",
+    "QueryRowContext(", "ExecContext(", "template.HTML(", "template.JS(", "template.URL(",
+    "http.ListenAndServe(", "http.ListenAndServeTLS(", "gin.Default()", "c.Query(", "c.PostForm("
+  ],
+  "ccpp": [
+    "system(", "popen(", "execl(", "execv(", "execle(", "execve(", "execlp(", "execvp(",
+    "strcpy(", "strcat(", "sprintf(", "vsprintf(", "gets(", "scanf(", "fscanf(", "sscanf(",
+    "memcpy(", "memmove(", "memset(", "chroot(", "chmod(", "chown(", "setuid(", "setgid(",
+    "getenv(", "rand(", "srand(", "malloc(", "calloc(", "realloc(", "free(", "alloca("
+  ],
+  "devops": [
+    "FROM ubuntu:latest", "FROM debian:latest", "privileged: true", "hostNetwork: true",
+    "allowPrivilegeEscalation: true", "runAsUser: 0", "runAsNonRoot: false", "AWS_ACCESS_KEY_ID",
+    "AWS_SECRET_ACCESS_KEY", "id_rsa", "PRIVATE KEY", "password:", "PASSWORD", "secret:",
+    "token:", "TOKEN", "api_key", "API_KEY", "certificates:", "client-cert-auth"
+  ],
+  "ruby": [
+    "eval(", "Kernel.eval", "instance_eval", "module_eval", "class_eval", "system(",
+    "exec(", "open(", "IO.popen(", "PTY.spawn(", "send(", "__send__", "public_send(",
+    "YAML.load(", "Marshal.load(", "Digest::MD5.hexdigest", "Digest::SHA1.hexdigest",
+    "cookies.signed", "html_safe", "raw(", "params[", "session["
+  ],
+  "rust": [
+    "unsafe {", "Command::new(", "std::process::Command", "panic!", "unwrap()", "expect(",
+    "MD5::new()", "Sha1::new()", "transmute(", "ptr::read", "ptr::write", "mem::uninitialized",
+    "static mut", "sqlx::query_as", "std::fs::File", "RawString", "set_var(", "remove_var("
+  ],
+  "csharp": [
+    "Process.Start(", "ProcessStartInfo", "Assembly.Load(", "Assembly.LoadFrom(", 
+    "MD5.Create()", "SHA1CryptoServiceProvider", "DESCryptoServiceProvider", 
+    "SqlDataAdapter(", "SqlCommand(", "ExecuteReader(", "ObjectStateFormatter",
+    "BinaryFormatter", "LosFormatter", "AllowPartiallyTrustedCallers", 
+    "ValidateRequest=\"false\"", "Request.QueryString[", "Request.Form[", "Session["
+  ],
+  "swift": [
+    "Process()", "NSTask", "unsafeBitCast", "UnsafeMutablePointer", "UnsafePointer", 
+    "UnsafeMutableRawPointer", "UnsafeRawPointer", "CC_MD5", "CC_SHA1", 
+    "kSecAttrAccessibleAlways", "kSecAttrAccessibleAlwaysThisDeviceOnly", 
+    "stringWithContentsOfFile", "evaluateJavaScript(", "UserDefaults.standard", 
+    "NSUserDefaults"
+  ],
+  "kotlin": [
+    "Runtime.getRuntime().exec(", "ProcessBuilder(", "java.lang.reflect", 
+    "MessageDigest.getInstance(\"MD5\")", "MessageDigest.getInstance(\"SHA-1\")", 
+    "SQLiteDatabase.rawQuery(", "rawQuery(", "execSQL(", "loadLibrary(", 
+    "allowBackup=\"true\"", "debuggable=\"true\"", "getSharedPreferences(", 
+    "MODE_WORLD_READABLE", "MODE_WORLD_WRITEABLE", "WebView", "setJavaScriptEnabled(true)"
+  ],
+  "sql": [
+    "SELECT * FROM", "UNION SELECT", "INSERT INTO", "UPDATE ", "DELETE FROM", 
+    "DROP TABLE", "OR '1'='1", "OR 1=1", "admin' --", "admin' #", "xp_cmdshell", 
+    "GRANT ALL PRIVILEGES", "ALTER TABLE", "INFORMATION_SCHEMA", "sysdatabases", 
+    "sysobjects", "pg_sleep(", "SLEEP(", "BENCHMARK(", "WAITFOR DELAY"
+  ]
+}
